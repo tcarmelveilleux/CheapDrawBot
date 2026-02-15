@@ -16,7 +16,7 @@ import logging
 matplotlib.use('TkAgg')
 
 import numpy as np
-from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg, NavigationToolbar2TkAgg
+from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg, NavigationToolbar2Tk
 # implement the default mpl key bindings
 from matplotlib.backend_bases import key_press_handler
 import matplotlib.pyplot as plt
@@ -482,7 +482,7 @@ def _setup_logging():
 def main():
     _setup_logging()
     root = Tk.Tk()
-    app = DrawbotApp(root, ghetto_port="COM37") #, hmi_port="COM37")
+    app = DrawbotApp(root) #ghetto_port="COM37")
     center(root)
     root.title("Drawbot GUI v%s" % VERSION)
     root.mainloop()

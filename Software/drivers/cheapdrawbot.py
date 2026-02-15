@@ -20,6 +20,7 @@ from utils.plotutils import plot_feasible_xy_theta
 from utils.hashutils import params_hash
 from drawbot_driver import DrawbotDriver, DrawbotKinematics
 
+# Old CheapDrawBot
 MIN_US_A = 1952.25
 MIN_ANGLE_RAD_A = pi/4.0
 MAX_US_A = 1018.75
@@ -34,6 +35,22 @@ MIN_ANGLE_RAD_B = MIN_ANGLE_RAD_A
 MAX_ANGLE_RAD_B = MAX_ANGLE_RAD_A
 MIN_US_B = MIN_US_A + B_OFFSET_US
 MAX_US_B = MAX_US_A + B_OFFSET_US
+
+######### New CheapDrawBot
+# MIN_US_A = 1952.50
+# MIN_ANGLE_RAD_A = pi/4.0
+# MAX_US_A = 1026.25
+# MAX_ANGLE_RAD_A = 3.0 * pi / 4.0
+#
+# MIN_US_B = 1834.75
+# MIN_ANGLE_RAD_B = pi/4.0
+# MAX_US_B = 953.5
+# MAX_ANGLE_RAD_B = 3.0 * pi / 4.0
+#
+# PEN_UP_US = 1877.0
+# PEN_DOWN_US = 1623.0
+# PEN_UPDOWN_CHAN = 2
+# COUNTS_PER_US = 4
 
 # Cal A 135=3*pi/4.0=1018.75us
 #     120=1151.75

@@ -9,7 +9,7 @@ Created on: 2017-03-21
 Copyright 2017, Tennessee Carmel-Veilleux.
 """
 import numpy as np
-from activity import Activity, NumericalActivityParam
+from activities.activity import Activity, NumericalActivityParam
 
 class SpirographActivity(Activity):
     def __init__(self, parent, drawbot, *args, **kwargs):

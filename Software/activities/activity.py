@@ -18,8 +18,7 @@ else:
     import tkinter as Tk
     from tkinter import ttk
 
-import tkFileDialog
-import tkMessageBox
+from tkinter import filedialog, messagebox
 
 class ActivityParam(object):
     def __init__(self, name, desc, value, **kwargs):
@@ -166,7 +165,7 @@ class Activity(object):
         return self._params[name]
 
     def _show_error(self, message, title="Error"):
-        tkMessageBox.showerror(title, message)
+        messagebox.showerror(title, message)
 
     def _make_entry(self, parent, caption, width=None, **options):
         ttk.Label(parent, text=caption).pack(side=Tk.LEFT)
@@ -199,10 +198,10 @@ class Activity(object):
 
     def _handle_browse_button(self, str_var, param):
         if not param.is_save:
-            filename = tkFileDialog.askopenfilename(filetypes=param.filetypes, title="Open '%s' file..." % param.desc)
+            filename = filedialog.askopenfilename(filetypes=param.filetypes, title="Open '%s' file..." % param.desc)
         else:
-            filename = tkFileDialog.asksaveasfilename(filetypes=param.filetypes,
-                                                      title="Select filename to save '%s' file..." % param.desc)
+            filename = filedialog.asksaveasfilename(filetypes=param.filetypes,
+                                                    title="Select filename to save '%s' file..." % param.desc)
 
         if len(filename) > 0:
             param.value = filename
