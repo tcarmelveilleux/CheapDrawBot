@@ -1,0 +1,14 @@
+{
+    "parameterSets": {
+        "thetaa": {
+            "$fn": "50",
+            "distance_uv": "100",
+            "length_l": "120",
+            "radius_r": "60",
+            "solution_mode": "1",
+            "theta_a": "55",
+            "theta_b": "120"
+        }
+    },
+    "fileFormatVersion": "1"
+}
